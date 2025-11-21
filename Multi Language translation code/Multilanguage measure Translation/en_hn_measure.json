@@ -1,0 +1,10 @@
+{
+    "Total Sales Amount": "कुल_बिक्री_राशि",
+    "Total Order Quantity": "कुल_आदेश_मात्रा",
+    "Average Product Price": "औसत_उत्पाद_मूल्य",
+    "Total Revenue by Category": "श्रेणी_के_अनुसार_कुल_राजस्व",
+    "SalesThisYear": "इस_वर्ष_की_बिक्री",
+    "SalesLastYear": "पिछले_वर्ष_की_बिक्री",
+    "YoY Growth": "वर्ष-दर-वर्ष_वृद्धि",
+    "YTD_Sales": "वर्ष_से_तारीख_तक_बिक्री"
+}

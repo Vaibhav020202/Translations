@@ -1,0 +1,8 @@
+{
+    "SalesOrderDetail": "Détail_Commande_Client",
+    "ProductModelProductDescription": "Description_Modèle_Produit",
+    "Product": "Produit",
+    "ProductCategory": "Catégorie_Produit",
+    "ProductDescription": "Description_Produit",
+    "ProductHierarchy": "Hiérarchie_Produit"
+}

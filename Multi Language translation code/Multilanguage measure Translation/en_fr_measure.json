@@ -1,0 +1,10 @@
+{
+  "Total Sales Amount": "Montant_total_des_ventes",
+  "Total Order Quantity": "Quantité_totale_de_commandes",
+  "Average Product Price": "Prix_moyen_du_produit",
+  "Total Revenue by Category": "Revenu_total_par_catégorie",
+  "SalesThisYear": "Ventes_cette_année",
+  "SalesLastYear": "Ventes_lannée_dernière",
+  "YoY Growth": "Croissance_annuelle",
+  "YTD_Sales": "Ventes_depuis_le_début_de_lannée"
+}
